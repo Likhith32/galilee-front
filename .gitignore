@@ -1,5 +1,7 @@
+# ========================
 # Logs
-logs
+# ========================
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,18 +9,69 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# ========================
+# Node.js Dependencies
+# ========================
+node_modules/
+
+# ========================
+# Build / Distribution
+# ========================
+dist/
+dist-ssr/
+build/
 *.local
 
-# Editor directories and files
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Editor / IDE Files
+# ========================
 .vscode/*
 !.vscode/extensions.json
-.idea
-.DS_Store
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# ========================
+# OS Generated Files
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================
+# Testing & Coverage
+# ========================
+coverage/
+*.lcov
+
+# ========================
+# Temporary Files
+# ========================
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ========================
+# Backend (bible-backend/)
+# ========================
+bible-backend/__pycache__/
+bible-backend/*.pyc
+bible-backend/venv/
+bible-backend/.venv/
+bible-backend/.env
+bible-backend/instance/
+bible-backend/*.sqlite3
+bible-backend/*.db
+bible-backend/logs/
